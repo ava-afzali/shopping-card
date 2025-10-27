@@ -98,4 +98,33 @@ shoppingList.forEach((product, index) => {
   });
 });
 
-console.log(shoppingBasket);
+// footer
+const footer = document.createElement("footer");
+footer.classList = "footer";
+container.appendChild(footer);
+
+const copyrigtText = document.createElement("span");
+copyrigtText.classList = "copyrightText";
+copyrigtText.innerHTML = "@ 2025 Shopify ";
+footer.appendChild(copyrigtText);
+
+// social media
+const socialMedias = document.createElement("div");
+socialMedias.classList = "socialMedias";
+footer.appendChild(socialMedias);
+
+const twitter = document.createElement("i");
+twitter.classList = "fa-brands fa-twitter ";
+socialMedias.appendChild(twitter);
+
+const facebook = document.createElement("i");
+facebook.classList = "fa-brands fa-facebook";
+socialMedias.appendChild(facebook);
+
+const youtube = document.createElement("i");
+youtube.classList = "fa-brands fa-youtube";
+socialMedias.appendChild(youtube);
+
+const telegram = document.createElement("i");
+telegram.classList = "fa-brands fa-telegram";
+socialMedias.appendChild(telegram);
