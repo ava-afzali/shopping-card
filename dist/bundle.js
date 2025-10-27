@@ -16,7 +16,7 @@
   \**************************************************************/
 /***/ ((module, __webpack_exports__, __webpack_require__) => {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/noSourceMaps.js */ \"./node_modules/css-loader/dist/runtime/noSourceMaps.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/api.js */ \"./node_modules/css-loader/dist/runtime/api.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);\n// Imports\n\n\nvar ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));\n// Module\n___CSS_LOADER_EXPORT___.push([module.id, `* {\n  padding: 0;\n  margin: 0;\n  box-sizing: border-box;\n  list-style-type: none;\n}\n\n.container {\n  background-color: rgb(220, 220, 220);\n  padding: 13px;\n}\n\n.header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n\n  margin: auto;\n  background-color: white;\n  border-radius: 3px;\n  padding: 10px 20px;\n}\n\n.logo {\n  width: 40px;\n}\n\n.title {\n  font-size: 30px;\n  padding: 15px 20px;\n}\n\n.basketIcon {\n  font-size: 20px;\n}\n\n.basketIcon:hover {\n  font-size: 20px;\n  color: rgb(61, 63, 184);\n}\n`, \"\"]);\n// Exports\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);\n\n\n//# sourceURL=webpack://task1/./src/styles.css?./node_modules/css-loader/dist/cjs.js\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/noSourceMaps.js */ \"./node_modules/css-loader/dist/runtime/noSourceMaps.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../node_modules/css-loader/dist/runtime/api.js */ \"./node_modules/css-loader/dist/runtime/api.js\");\n/* harmony import */ var _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);\n// Imports\n\n\nvar ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_node_modules_css_loader_dist_runtime_noSourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));\n// Module\n___CSS_LOADER_EXPORT___.push([module.id, `* {\n  padding: 0;\n  margin: 0;\n  box-sizing: content-box;\n  list-style-type: none;\n}\n\n.container {\n  background-color: rgb(220, 220, 220);\n  padding: 13px;\n}\n\n.header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n\n  margin: auto;\n  background-color: white;\n  border-radius: 3px;\n  padding: 10px 20px;\n}\n\n.logo {\n  width: 40px;\n}\n\n.title {\n  font-size: 30px;\n  padding: 15px 20px;\n}\n\n.basketIcon {\n  font-size: 20px;\n}\n\n.basketIcon:hover {\n  font-size: 20px;\n  color: rgb(61, 63, 184);\n}\n\n.sectionContent {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 30px;\n}\n\n.product {\n  background-color: white;\n  border-radius: 5px;\n  padding: 10px;\n}\n\n.Productimage {\n  width: 100%;\n}\n\n.productContent {\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n}\n\n.productContent h2 {\n  font-size: 22px;\n  font-weight: bold;\n}\n\n.productContent h3 {\n  color: rgb(140, 140, 140);\n  font-weight: lighter;\n}\n\n.addCardBtn {\n  background-color: rgb(90, 92, 221);\n  padding: 5px;\n  font-size: 18px;\n  color: white;\n  border: none;\n  outline: none;\n  border-radius: 5px;\n}\n\n.addCardBtn:hover {\n  background-color: white;\n  border: solid 2px rgb(90, 92, 221);\n  color: rgb(90, 92, 221);\n}\n\n@media (max-width: 640px) {\n  .sectionContent {\n    grid-template-columns: 1fr;\n  }\n}\n\n@media (min-width: 641px) and (max-width: 1300px) {\n  .sectionContent {\n    grid-template-columns: repeat(2, 1fr);\n  }\n}\n`, \"\"]);\n// Exports\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);\n\n\n//# sourceURL=webpack://task1/./src/styles.css?./node_modules/css-loader/dist/cjs.js\n}");
 
 /***/ }),
 
@@ -100,6 +100,86 @@ eval("{\n\n/* istanbul ignore next  */\nfunction styleTagTransform(css, styleEle
 
 /***/ }),
 
+/***/ "./src/assets/AppleWatch.png":
+/*!***********************************!*\
+  !*** ./src/assets/AppleWatch.png ***!
+  \***********************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/4dbf15617bcb4afba870.png\";\n\n//# sourceURL=webpack://task1/./src/assets/AppleWatch.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/IpadPro.png":
+/*!********************************!*\
+  !*** ./src/assets/IpadPro.png ***!
+  \********************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/2fd3456f3dc72e2f6714.png\";\n\n//# sourceURL=webpack://task1/./src/assets/IpadPro.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/Iphone17Pro.png":
+/*!************************************!*\
+  !*** ./src/assets/Iphone17Pro.png ***!
+  \************************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/8a2fe66819d3d03626d4.png\";\n\n//# sourceURL=webpack://task1/./src/assets/Iphone17Pro.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/MacbookAir.png":
+/*!***********************************!*\
+  !*** ./src/assets/MacbookAir.png ***!
+  \***********************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/bcbd3b60983413f0a737.png\";\n\n//# sourceURL=webpack://task1/./src/assets/MacbookAir.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/SamsungS10Plus.png":
+/*!***************************************!*\
+  !*** ./src/assets/SamsungS10Plus.png ***!
+  \***************************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/e7e8bdfaf08131a7e2ba.png\";\n\n//# sourceURL=webpack://task1/./src/assets/SamsungS10Plus.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/SamsungS24.png":
+/*!***********************************!*\
+  !*** ./src/assets/SamsungS24.png ***!
+  \***********************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/92450a1349e443cb5805.png\";\n\n//# sourceURL=webpack://task1/./src/assets/SamsungS24.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/SamsungS25Ultra.png":
+/*!****************************************!*\
+  !*** ./src/assets/SamsungS25Ultra.png ***!
+  \****************************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/a8e0771b19df803602bc.png\";\n\n//# sourceURL=webpack://task1/./src/assets/SamsungS25Ultra.png?\n}");
+
+/***/ }),
+
+/***/ "./src/assets/Xiaomi17Pro.png":
+/*!************************************!*\
+  !*** ./src/assets/Xiaomi17Pro.png ***!
+  \************************************/
+/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+
+eval("{module.exports = __webpack_require__.p + \"images/93328ac200352c7ab536.png\";\n\n//# sourceURL=webpack://task1/./src/assets/Xiaomi17Pro.png?\n}");
+
+/***/ }),
+
 /***/ "./src/assets/mark.svg":
 /*!*****************************!*\
   !*** ./src/assets/mark.svg ***!
@@ -116,7 +196,17 @@ eval("{module.exports = __webpack_require__.p + \"images/0cff86faaf87a69df8a2.sv
   \**********************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _assets_mark_svg__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./assets/mark.svg */ \"./src/assets/mark.svg\");\n/* harmony import */ var _styles_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./styles.css */ \"./src/styles.css\");\n// import { shoppingList, discountlist } from \"./shoppingList\";\n\n\nconst shoppingBasket = [];\n\n// create container\nconst container = document.createElement(\"div\");\ncontainer.classList = \"container\";\ndocument.body.appendChild(container);\n\n// create header\nconst header = document.createElement(\"header\");\nheader.classList = \"header\";\ncontainer.appendChild(header);\n\n// create logo\nconst logo = document.createElement(\"img\");\nlogo.className = \"logo\";\nlogo.src = _assets_mark_svg__WEBPACK_IMPORTED_MODULE_0__;\nheader.appendChild(logo);\n\n// create basket shopping icon\nconst basketIcon = document.createElement(\"i\");\nbasketIcon.className = \"fa-solid fa-basket-shopping basketIcon\";\nheader.appendChild(basketIcon);\n\n\n//# sourceURL=webpack://task1/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _shoppingList__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./shoppingList */ \"./src/shoppingList.js\");\n/* harmony import */ var _assets_mark_svg__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./assets/mark.svg */ \"./src/assets/mark.svg\");\n/* harmony import */ var _styles_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./styles.css */ \"./src/styles.css\");\n\n\n\nconst shoppingBasket = [];\n\n// create container\nconst container = document.createElement(\"div\");\ncontainer.classList = \"container\";\ndocument.body.appendChild(container);\n\n// create header\nconst header = document.createElement(\"header\");\nheader.classList = \"header\";\ncontainer.appendChild(header);\n\n// create logo\nconst logo = document.createElement(\"img\");\nlogo.className = \"logo\";\nlogo.src = _assets_mark_svg__WEBPACK_IMPORTED_MODULE_1__;\nheader.appendChild(logo);\n\n// create basket shopping icon\nconst basketIcon = document.createElement(\"i\");\nbasketIcon.className = \"fa-solid fa-basket-shopping basketIcon\";\nheader.appendChild(basketIcon);\n\n// main\nconst main = document.createElement(\"main\");\nmain.classList = \"main\";\ncontainer.appendChild(main);\n\n// section one\nconst sectionOne = document.createElement(\"section\");\nsectionOne.classList = \"section\";\nmain.appendChild(sectionOne);\n\n// title\nconst title = document.createElement(\"h1\");\ntitle.classList = \"title\";\ntitle.innerHTML = \"Products\";\nsectionOne.appendChild(title);\n\n// section content\nconst sectionContent = document.createElement(\"div\");\nsectionContent.classList = \"sectionContent\";\nsectionOne.appendChild(sectionContent);\n\n// add to shopping basket function\nfunction addCard(product) {\n  const existingItem = shoppingBasket.find((item) => item.id === product.id);\n\n  if (existingItem) {\n    existingItem.quantity += 1;\n  } else {\n    shoppingBasket.push({ ...product, quantity: 1 });\n  }\n}\n\n// create main page\n_shoppingList__WEBPACK_IMPORTED_MODULE_0__.shoppingList.forEach((product, index) => {\n  // product container\n  const productContainer = document.createElement(\"div\");\n  productContainer.className = \"product\";\n  sectionContent.appendChild(productContainer);\n\n  // image container of product\n  const imgContainer = document.createElement(\"div\");\n  imgContainer.className = \"imgcontainer\";\n  productContainer.appendChild(imgContainer);\n\n  // image of product\n  const Productimage = document.createElement(\"img\");\n  Productimage.className = \"Productimage\";\n  Productimage.src = product.image;\n  imgContainer.appendChild(Productimage);\n\n  // content of product\n  const productContent = document.createElement(\"div\");\n  productContent.className = \"productContent\";\n  productContainer.appendChild(productContent);\n\n  // product name\n  const productName = document.createElement(\"h2\");\n  productName.innerHTML = `${product.name}`;\n  productContent.appendChild(productName);\n  // product price\n  const productPrice = document.createElement(\"h3\");\n  productPrice.innerHTML = `${product.price}$`;\n  productContent.appendChild(productPrice);\n\n  // product button\n  const addCardBtn = document.createElement(\"button\");\n  addCardBtn.className = \"addCardBtn\";\n  addCardBtn.innerHTML = \"Add to card\";\n  productContent.appendChild(addCardBtn);\n  addCardBtn.addEventListener(\"click\", () => {\n    addCard(product);\n  });\n});\n\nconsole.log(shoppingBasket);\n\n\n//# sourceURL=webpack://task1/./src/index.js?\n}");
+
+/***/ }),
+
+/***/ "./src/shoppingList.js":
+/*!*****************************!*\
+  !*** ./src/shoppingList.js ***!
+  \*****************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   discountlist: () => (/* binding */ discountlist),\n/* harmony export */   shoppingList: () => (/* binding */ shoppingList)\n/* harmony export */ });\n/* harmony import */ var _assets_AppleWatch_png__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./assets/AppleWatch.png */ \"./src/assets/AppleWatch.png\");\n/* harmony import */ var _assets_IpadPro_png__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./assets/IpadPro.png */ \"./src/assets/IpadPro.png\");\n/* harmony import */ var _assets_Iphone17Pro_png__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./assets/Iphone17Pro.png */ \"./src/assets/Iphone17Pro.png\");\n/* harmony import */ var _assets_MacbookAir_png__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./assets/MacbookAir.png */ \"./src/assets/MacbookAir.png\");\n/* harmony import */ var _assets_SamsungS10Plus_png__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./assets/SamsungS10Plus.png */ \"./src/assets/SamsungS10Plus.png\");\n/* harmony import */ var _assets_SamsungS24_png__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./assets/SamsungS24.png */ \"./src/assets/SamsungS24.png\");\n/* harmony import */ var _assets_SamsungS25Ultra_png__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./assets/SamsungS25Ultra.png */ \"./src/assets/SamsungS25Ultra.png\");\n/* harmony import */ var _assets_Xiaomi17Pro_png__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./assets/Xiaomi17Pro.png */ \"./src/assets/Xiaomi17Pro.png\");\n\n\n\n\n\n\n\n\n\nconst shoppingList = [\n  { id: 1, name: \"Iphone 17 Pro\", price: 1800, image: _assets_Iphone17Pro_png__WEBPACK_IMPORTED_MODULE_2__ },\n  { id: 2, name: \"Ipad Pro\", price: 1600, image: _assets_IpadPro_png__WEBPACK_IMPORTED_MODULE_1__ },\n  { id: 3, name: \"Samsung S24\", price: 800, image: _assets_SamsungS24_png__WEBPACK_IMPORTED_MODULE_5__ },\n  { id: 4, name: \"Samsung S25 Ultra\", price: 1200, image: _assets_SamsungS25Ultra_png__WEBPACK_IMPORTED_MODULE_6__ },\n  { id: 5, name: \"Xiaomi 17 Pro\", price: 600, image: _assets_Xiaomi17Pro_png__WEBPACK_IMPORTED_MODULE_7__ },\n  { id: 6, name: \"Macbook Air\", price: 1300, image: _assets_MacbookAir_png__WEBPACK_IMPORTED_MODULE_3__ },\n  { id: 7, name: \"Apple Watch\", price: 800, image: _assets_AppleWatch_png__WEBPACK_IMPORTED_MODULE_0__ },\n  { id: 8, name: \"Samsung S10 +\", price: 1200, image: _assets_SamsungS10Plus_png__WEBPACK_IMPORTED_MODULE_4__ },\n];\n\nconst discountlist = [\n  { discount: \" 1\", percent: 10 },\n  { discount: \"2\", percent: 20 },\n  { discount: \"3\", percent: 30 },\n];\n\n\n//# sourceURL=webpack://task1/./src/shoppingList.js?\n}");
 
 /***/ }),
 

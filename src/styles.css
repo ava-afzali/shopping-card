@@ -1,7 +1,7 @@
 * {
   padding: 0;
   margin: 0;
-  box-sizing: border-box;
+  box-sizing: content-box;
   list-style-type: none;
 }
 
@@ -37,4 +37,64 @@
 .basketIcon:hover {
   font-size: 20px;
   color: rgb(61, 63, 184);
+}
+
+.sectionContent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.product {
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.Productimage {
+  width: 100%;
+}
+
+.productContent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productContent h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.productContent h3 {
+  color: rgb(140, 140, 140);
+  font-weight: lighter;
+}
+
+.addCardBtn {
+  background-color: rgb(90, 92, 221);
+  padding: 5px;
+  font-size: 18px;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+}
+
+.addCardBtn:hover {
+  background-color: white;
+  border: solid 2px rgb(90, 92, 221);
+  color: rgb(90, 92, 221);
+}
+
+@media (max-width: 640px) {
+  .sectionContent {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1300px) {
+  .sectionContent {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
