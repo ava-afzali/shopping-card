@@ -75,7 +75,7 @@
   font-weight: lighter;
 }
 
-.addCardBtn {
+.addToCardBtn {
   background-color: rgb(90, 92, 221);
   padding: 5px;
   font-size: 18px;
@@ -85,10 +85,30 @@
   border-radius: 5px;
 }
 
-.addCardBtn:hover {
+.addToCardBtn:hover {
   background-color: white;
   border: solid 2px rgb(90, 92, 221);
   color: rgb(90, 92, 221);
+}
+
+.controlCardBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+}
+
+.quantityBox {
+  display: flex;
+  gap: 10px;
+}
+
+.quantityBtn {
+  border: none;
+  color: rgb(90, 92, 221);
+  background-color: white;
+  font-size: larger;
+  outline: none;
 }
 
 .footer {

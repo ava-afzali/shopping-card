@@ -1,7 +1,7 @@
 import { shoppingList, discountlist } from "./shoppingList";
 import mark from "./assets/mark.svg";
 import "./styles.css";
-const shoppingBasket = [];
+let shoppingBasket = [];
 
 // create container
 const container = document.createElement("div");
@@ -45,15 +45,72 @@ const sectionContent = document.createElement("div");
 sectionContent.classList = "sectionContent";
 sectionOne.appendChild(sectionContent);
 
-// add to shopping basket function
-function addCard(product) {
-  const existingItem = shoppingBasket.find((item) => item.id === product.id);
+// add to shopping basket
+function addToCard(addToCardBtn, productContent, product) {
+  shoppingBasket.push({ ...product, quantity: 1 });
+  const newproduct = shoppingBasket.find((p) => product.id === p.id);
+  updateQuantityBox(addToCardBtn, productContent, newproduct);
+}
 
-  if (existingItem) {
-    existingItem.quantity += 1;
-  } else {
-    shoppingBasket.push({ ...product, quantity: 1 });
-  }
+// remove from shopping basket
+function remove(item, addToCardBtn, controlCardBox) {
+  const updateBasket = shoppingBasket.filter((product) => {
+    return item.id != product.id;
+  });
+  shoppingBasket = updateBasket;
+  controlCardBox.replaceWith(addToCardBtn);
+}
+
+// update quantity box
+function updateQuantityBox(addToCardBtn, productContent, product) {
+  const controlCardBox = document.createElement("div");
+  controlCardBox.classList = "controlCardBox";
+  productContent.appendChild(controlCardBox);
+
+  // create remove button
+  const removeBtn = document.createElement("button");
+  removeBtn.classList.add("quantityBtn");
+  removeBtn.innerHTML = "Remove";
+  controlCardBox.appendChild(removeBtn);
+  removeBtn.addEventListener("click", () => {
+    remove(product, addToCardBtn, controlCardBox);
+  });
+
+  // container of plus button and qantity and minus button
+  const quantityBox = document.createElement("div");
+  quantityBox.classList = "quantityBox";
+  controlCardBox.appendChild(quantityBox);
+
+  // create minus button
+  const minusBtn = document.createElement("button");
+  minusBtn.innerHTML = "-";
+  minusBtn.classList.add("quantityBtn");
+  quantityBox.appendChild(minusBtn);
+  minusBtn.addEventListener("click", () => {
+    if (product.quantity > 1) {
+      product.quantity -= 1;
+      productQuantity.innerHTML = `${product.quantity}`;
+    } else {
+      remove(product, addToCardBtn, controlCardBox);
+    }
+  });
+
+  // quantity
+  const productQuantity = document.createElement("span");
+  productQuantity.innerHTML = `${product.quantity}`;
+  quantityBox.appendChild(productQuantity);
+
+  // create plusButton
+  const plusBtn = document.createElement("button");
+  plusBtn.classList.add("quantityBtn");
+  plusBtn.innerHTML = "+";
+  quantityBox.appendChild(plusBtn);
+  plusBtn.addEventListener("click", () => {
+    product.quantity += 1;
+    productQuantity.innerHTML = `${product.quantity}`;
+  });
+
+  addToCardBtn.replaceWith(controlCardBox);
 }
 
 // create main page
@@ -89,12 +146,12 @@ shoppingList.forEach((product, index) => {
   productContent.appendChild(productPrice);
 
   // product button
-  const addCardBtn = document.createElement("button");
-  addCardBtn.className = "addCardBtn";
-  addCardBtn.innerHTML = "Add to card";
-  productContent.appendChild(addCardBtn);
-  addCardBtn.addEventListener("click", () => {
-    addCard(product);
+  const addToCardBtn = document.createElement("button");
+  addToCardBtn.className = "addToCardBtn";
+  addToCardBtn.innerHTML = "Add to card";
+  productContent.appendChild(addToCardBtn);
+  addToCardBtn.addEventListener("click", (event) => {
+    addToCard(addToCardBtn, productContent, product);
   });
 });
 
