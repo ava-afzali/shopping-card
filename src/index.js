@@ -23,6 +23,9 @@ header.appendChild(logo);
 const basketIcon = document.createElement("i");
 basketIcon.className = "fa-solid fa-basket-shopping basketIcon";
 header.appendChild(basketIcon);
+basketIcon.addEventListener("click", () => {
+  cart.classList.toggle("showbar");
+});
 
 // main
 const main = document.createElement("main");
@@ -50,15 +53,16 @@ function addToCard(addToCardBtn, productContent, product) {
   shoppingBasket.push({ ...product, quantity: 1 });
   const newproduct = shoppingBasket.find((p) => product.id === p.id);
   updateQuantityBox(addToCardBtn, productContent, newproduct);
+  renderCart();
 }
 
 // remove from shopping basket
-function remove(item, addToCardBtn, controlCardBox) {
+function remove(item) {
   const updateBasket = shoppingBasket.filter((product) => {
     return item.id != product.id;
   });
   shoppingBasket = updateBasket;
-  controlCardBox.replaceWith(addToCardBtn);
+  renderCart(shoppingBasket);
 }
 
 // update quantity box
@@ -73,7 +77,8 @@ function updateQuantityBox(addToCardBtn, productContent, product) {
   removeBtn.innerHTML = "Remove";
   controlCardBox.appendChild(removeBtn);
   removeBtn.addEventListener("click", () => {
-    remove(product, addToCardBtn, controlCardBox);
+    remove(product);
+    controlCardBox.replaceWith(addToCardBtn);
   });
 
   // container of plus button and qantity and minus button
@@ -91,8 +96,10 @@ function updateQuantityBox(addToCardBtn, productContent, product) {
       product.quantity -= 1;
       productQuantity.innerHTML = `${product.quantity}`;
     } else {
-      remove(product, addToCardBtn, controlCardBox);
+      remove(product);
+      controlCardBox.replaceWith(addToCardBtn);
     }
+    renderCart();
   });
 
   // quantity
@@ -108,6 +115,7 @@ function updateQuantityBox(addToCardBtn, productContent, product) {
   plusBtn.addEventListener("click", () => {
     product.quantity += 1;
     productQuantity.innerHTML = `${product.quantity}`;
+    renderCart();
   });
 
   addToCardBtn.replaceWith(controlCardBox);
@@ -147,7 +155,7 @@ shoppingList.forEach((product, index) => {
 
   // product button
   const addToCardBtn = document.createElement("button");
-  addToCardBtn.className = "addToCardBtn";
+  addToCardBtn.className = "cardBtn";
   addToCardBtn.innerHTML = "Add to card";
   productContent.appendChild(addToCardBtn);
   addToCardBtn.addEventListener("click", (event) => {
@@ -185,3 +193,102 @@ socialMedias.appendChild(youtube);
 const telegram = document.createElement("i");
 telegram.classList = "fa-brands fa-telegram";
 socialMedias.appendChild(telegram);
+
+// create shopping cart
+const cart = document.createElement("div");
+cart.classList = "cart";
+cart.innerHTML = "<h2 class='cartText'>Shopping cart</h2>";
+document.body.appendChild(cart);
+
+// cart content
+const cartContent = document.createElement("div");
+cartContent.classList = "cartContent";
+cart.appendChild(cartContent);
+
+//ul for cart items
+const cartItems = document.createElement("ul");
+cartItems.classList = "cartItems ";
+cartContent.appendChild(cartItems);
+
+// cart summery
+const cartSummery = document.createElement("div");
+cartSummery.classList = "cartSummery";
+
+function subtotal(list) {
+  const total = list.reduce(function (total, item) {
+    return total + item.price * item.quantity;
+  }, 0);
+
+  return total;
+}
+
+function renderCart() {
+  cartItems.innerHTML = "";
+  saveData(shoppingBasket);
+
+  shoppingBasket.forEach((item) => {
+    const itemContent = document.createElement("li");
+    itemContent.classList = "itemContent";
+    itemContent.innerHTML = `
+  <img src="${item.image}" class="cartImg">
+  <div class='cartContent'>
+  <div class="cartInfo">
+  <div>
+  <h2>${item.name}</h2>
+  <p>${item.type}</p>
+  </div>
+  
+  <h3>${item.price * item.quantity}$</h3>
+  
+  
+  </div>
+  <div class='cartControl'>
+  <p>Qty ${item.quantity}</p>
+  <button class="quantityBtn removeCart" >Remove</button>
+  </div>
+  </div>
+  `;
+    cartItems.appendChild(itemContent);
+
+    const removeCart = itemContent.querySelector(".removeCart");
+
+    removeCart.addEventListener("click", () => {
+      remove(item);
+      renderCart();
+      console.log(shoppingList);
+      function render(item) {
+        let finditem = shoppingList.find((p) => p.id === item.id);
+
+        // finditem.quantity = 0;
+
+        // productQuantity.innerHTML = `${finditem.quantity}`;
+      }
+    });
+  });
+
+  cartSummery.innerHTML = `
+<div class=subtotal>
+<h2 class="cartText">Subtotal</h2>
+<h2 class="cartText" id="subtotal">${subtotal(shoppingBasket)}$</h2>
+</div>
+<p>Shipping and taxes calculated at checkout.</p>
+<button class="cardBtn checkoutBtn">Checkout</button>
+`;
+
+  cartContent.appendChild(cartSummery);
+}
+
+function saveData(list) {
+  // list.innerHTML save mikone toye variable data
+
+  localStorage.setItem("data", JSON.stringify(list));
+}
+
+function showTask() {
+  const items = localStorage.getItem("data");
+  const list = JSON.parse(items);
+  shoppingBasket.length = 0;
+  shoppingBasket.push(...list);
+}
+
+// showTask();
