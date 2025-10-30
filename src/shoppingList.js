@@ -53,3 +53,5 @@ export const discountlist = [
   { discount: "2", percent: 20 },
   { discount: "3", percent: 30 },
 ];
+
+export const shoppingBasket = [];
