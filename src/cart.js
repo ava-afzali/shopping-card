@@ -1,5 +1,6 @@
 import { saveData } from "./storage";
-import { shoppingBasket } from "./shoppingList";
+import { shoppingBasket } from "./data";
+import { createProductCardElement } from "./shopping-card";
 
 // remove from shopping basket
 export function remove(item) {
@@ -69,8 +70,11 @@ export function renderCart() {
 
     removeCart.addEventListener("click", () => {
       remove(item);
-      saveData();
+      saveData(shoppingBasket);
       renderCart();
+      const oldProduct = document.querySelector(".product");
+      const newProduct = createProductCardElement(item, 0);
+      oldProduct.replaceWith(newProduct);
     });
   });
 

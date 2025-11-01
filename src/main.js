@@ -1,9 +1,9 @@
 import { createProductCardElement } from "./shopping-card";
 
-import { shoppingList } from "./shoppingList";
+import { shoppingList } from "./data";
 
 import { remove, renderCart } from "./cart";
-import { shoppingBasket } from "./shoppingList";
+import { shoppingBasket } from "./data";
 import { saveData } from "./storage";
 
 export function createMainElement() {

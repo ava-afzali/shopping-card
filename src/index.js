@@ -7,6 +7,7 @@ import { fetchLocalData } from "./storage";
 import { renderCart } from "./cart";
 
 fetchLocalData();
+renderCart();
 
 // create container
 const container = document.createElement("div");

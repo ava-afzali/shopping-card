@@ -1,7 +1,6 @@
-import { shoppingBasket } from "./shoppingList";
+import { shoppingBasket } from "./data";
 
 export function saveData(list) {
-  // list.innerHTML save mikone toye variable data
   if (list) localStorage.setItem("data", JSON.stringify(list));
 }
 

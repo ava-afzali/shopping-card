@@ -1,3 +1,8 @@
+import { shoppingBasket } from "./data";
+import { saveData } from "./storage";
+import { renderCart } from "./cart";
+import { remove } from "./cart";
+
 export function createProductCardElement(product, quantity) {
   // product container
   const productContainer = document.createElement("div");
@@ -24,6 +29,7 @@ export function createProductCardElement(product, quantity) {
   productName.innerHTML = `${product.name}`;
   productContent.appendChild(productName);
   // product price
+
   const productPrice = document.createElement("h3");
   productPrice.innerHTML = `${product.price}$`;
   productContent.appendChild(productPrice);
@@ -36,7 +42,7 @@ export function createProductCardElement(product, quantity) {
     productContent.appendChild(addToCardBtn);
     addToCardBtn.addEventListener("click", (event) => {
       // TODO:
-      addToCard(addToCardBtn, productContent, product);
+      addToCard(productContainer, product);
     });
   } else {
     const controlCardBox = document.createElement("div");
@@ -52,12 +58,17 @@ export function createProductCardElement(product, quantity) {
     minusBtn.classList.add("quantityBtn");
     quantityBox.appendChild(minusBtn);
     minusBtn.addEventListener("click", () => {
-      if (product.quantity > 1) {
-        product.quantity -= 1;
+      const findproductincart = shoppingBasket.find((p) => p.id === product.id);
+      if (findproductincart.quantity > 1) {
+        quantity = findproductincart.quantity -= 1;
+
         productQuantity.innerHTML = `${quantity}`;
       } else {
         remove(product);
-        controlCardBox.replaceWith(addToCardBtn);
+        const newProductElement = createProductCardElement(product, 0);
+        productContainer.replaceWith(newProductElement);
+
+        // controlCardBox.replaceWith(addToCardBtn);
       }
       saveData(shoppingBasket);
       renderCart();
@@ -76,6 +87,9 @@ export function createProductCardElement(product, quantity) {
     plusBtn.addEventListener("click", () => {
       quantity += 1;
       productQuantity.innerHTML = `${quantity}`;
+      const findproductincart = shoppingBasket.find((p) => p.id === product.id);
+
+      findproductincart.quantity = quantity;
       saveData(shoppingBasket);
       renderCart();
     });
@@ -86,7 +100,9 @@ export function createProductCardElement(product, quantity) {
     removeBtn.innerHTML = "Remove";
     controlCardBox.appendChild(removeBtn);
     removeBtn.addEventListener("click", () => {
-      removeFromCart();
+      remove(product);
+      const newProductElement = createProductCardElement(product, 0);
+      productContainer.replaceWith(newProductElement);
     });
 
     controlCardBox.appendChild(quantityBox);
@@ -97,16 +113,11 @@ export function createProductCardElement(product, quantity) {
 }
 
 // add to shopping basket
-export function addToCard(addToCardBtn, productContent, product) {
+export function addToCard(productContainer, product) {
   shoppingBasket.push({ ...product, quantity: 1 });
-  const newproduct = shoppingBasket.find((p) => product.id === p.id);
-  updateQuantityBox(addToCardBtn, productContent, newproduct);
-  saveData(shoppingBasket);
-  renderCart();
-}
 
-export function removeFromCart() {
-  remove(product);
+  const newProductElement = createProductCardElement(product, 1);
+  productContainer.replaceWith(newProductElement);
   saveData(shoppingBasket);
   renderCart();
 }
